@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana AI Image Suite",
+  "description": "A professional web application that uses the Nano Banana (Gemini) API to perform a wide range of advanced AI image editing and generation tasks, from analysis and merging to artistic creation and movie poster generation.",
+  "requestFramePermissions": []
+}
